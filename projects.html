@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Varun H.</title>
+  <meta name="description" content="Resume and portfolio of Varun H., Full-Stack Developer and CSE student.">
+  <link rel="stylesheet" href="css/icons.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Mobile top bar -->
+  <header class="mobile-bar">
+    <a href="index.html" class="logo">VH</a>
+    <button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="icon icon-menu" aria-hidden="true"></i></button>
+  </header>
+
+  <!-- Sidebar navigation -->
+  <aside class="sidebar glass" id="sidebar">
+    <a href="index.html" class="logo">VH</a>
+    <p class="side-name">Varun H.</p>
+    <p class="side-role">Full-Stack Developer</p>
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="icon icon-house" aria-hidden="true"></i><span>Home</span></a></li>
+        <li><a href="about.html"><i class="icon icon-user" aria-hidden="true"></i><span>About Me</span></a></li>
+        <li><a href="education.html"><i class="icon icon-graduation-cap" aria-hidden="true"></i><span>Education</span></a></li>
+        <li><a href="skills.html"><i class="icon icon-code-xml" aria-hidden="true"></i><span>Skills</span></a></li>
+        <li><a href="projects.html" class="active" aria-current="page"><i class="icon icon-folder" aria-hidden="true"></i><span>Projects</span></a></li>
+        <li><a href="certifications.html"><i class="icon icon-award" aria-hidden="true"></i><span>Certifications</span></a></li>
+        <li><a href="contact.html"><i class="icon icon-mail" aria-hidden="true"></i><span>Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="theme-row">
+      <i class="icon icon-sun" aria-hidden="true"></i>
+      <button type="button" id="themeBtn" class="switch" aria-label="Switch light or dark theme"><span></span></button>
+      <i class="icon icon-moon" aria-hidden="true"></i>
+    </div>
+    <p class="motto">Dream &bull; Code &bull; Build</p>
+    <div class="socials"><a class="social" href="https://github.com/VARUN19206" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="icon icon-github" aria-hidden="true"></i></a><a class="social" href="#" data-link="linkedin" aria-label="LinkedIn" title="LinkedIn"><i class="icon icon-linkedin" aria-hidden="true"></i></a><a class="social" href="#" data-link="hackerrank" aria-label="HackerRank" title="HackerRank"><i class="icon icon-hackerrank" aria-hidden="true"></i></a><a class="social" href="https://leetcode.com/u/Varun123_H/" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode"><i class="icon icon-leetcode" aria-hidden="true"></i></a></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <div class="topbar">
+      <div class="search glass">
+        <i class="icon icon-search" aria-hidden="true"></i>
+        <input type="search" id="search" placeholder="Search pages, skills, projects..." autocomplete="off" aria-label="Search the site">
+        <ul id="searchResults" class="glass"></ul>
+      </div>
+      <a href="contact.html" class="badge glass"><span class="dot"></span>Available for Opportunities</a>
+    </div>
+
+    <header class="page-head reveal">
+      <h1>My <em>Projects</em></h1>
+      <p>Select View Details for more on each one.</p>
+    </header>
+    <section class="grid three">
+      <article class="card glass project reveal searchable" id="smart-campus">
+        <img src="images/projects/smart-campus.svg" alt="Smart Campus Management System image placeholder">
+        <h2>Smart Campus Management System</h2>
+        <p>Faculty room allocation: schedule lectures and get classrooms assigned by capacity and time slot, with conflict detection.</p>
+        <div class="chips"><span class="chip c0">React</span><span class="chip c1">Node.js</span><span class="chip c2">Express</span><span class="chip c3">MySQL</span></div>
+        <ul class="details"><li>JWT register and login</li><li>Lecture scheduling</li><li>Assigns the smallest suitable room</li><li>Prevents double booking</li><li>View, filter, sort and delete requests</li></ul>
+        <div class="actions">
+          <button type="button" class="btn small view-details">View Details</button>
+          <a class="btn outline small" href="https://github.com/VARUN19206/smart_campus" target="_blank" rel="noopener"><i class="icon icon-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </article>
+      <article class="card glass project reveal searchable" id="hospital">
+        <img src="images/projects/hospital.svg" alt="Hospital Management System image placeholder">
+        <h2>Hospital Management System</h2>
+        <p>Full-stack hospital app with Patient, Doctor, Admin and Billing portals.</p>
+        <div class="chips"><span class="chip c0">Java</span><span class="chip c1">Spring Boot</span><span class="chip c2">MySQL</span><span class="chip c3">HTML</span><span class="chip c4">CSS</span><span class="chip c0">JavaScript</span></div>
+        <ul class="details"><li>Role-based JWT authentication</li><li>Four separate portals</li><li>PDF bills</li><li>Email OTP and doctor assignment notices</li></ul>
+        <div class="actions">
+          <button type="button" class="btn small view-details">View Details</button>
+          <a class="btn outline small" href="https://github.com/VARUN19206/hospital-management-spring" target="_blank" rel="noopener"><i class="icon icon-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </article>
+      <article class="card glass project reveal searchable" id="sbi-ai">
+        <img src="images/projects/sbi-ai.svg" alt="SBI AI Banking image placeholder">
+        <h2>SBI AI Banking</h2>
+        <p>AI banking assistant built for a hackathon, with agents for spending, savings, loans, investments and bill reminders.</p>
+        <div class="chips"><span class="chip c0">React</span><span class="chip c1">Node.js</span><span class="chip c2">Express</span><span class="chip c3">MySQL</span><span class="chip c4">Gemini API</span></div>
+        <ul class="details"><li>Login with JWT</li><li>Transactions and dashboard</li><li>AI agent recommendations</li><li>Notifications and feedback</li></ul>
+        <div class="actions">
+          <button type="button" class="btn small view-details">View Details</button>
+          <a class="btn outline small" href="https://github.com/VARUN19206/sbi_ai_banking" target="_blank" rel="noopener"><i class="icon icon-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </article>
+      <article class="card glass project reveal searchable" id="ngo">
+        <img src="images/projects/ngo.svg" alt="NGO Donation and Volunteer Management System image placeholder">
+        <h2>NGO Donation and Volunteer Management System</h2>
+        <p>College mini-project to manage NGO donations and volunteers.</p>
+        <div class="chips"><span class="chip c0">Flask</span><span class="chip c1">Python</span><span class="chip c2">MySQL</span><span class="chip c3">HTML</span><span class="chip c4">CSS</span><span class="chip c0">JavaScript</span></div>
+        <ul class="details"><li>Donation management</li><li>Volunteer management</li></ul>
+        <div class="actions">
+          <button type="button" class="btn small view-details">View Details</button>
+          <a class="btn outline small" href="#" data-link="ngo"><i class="icon icon-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </article>
+      <article class="card glass project reveal searchable" id="ev-planner">
+        <img src="images/projects/ev-planner.svg" alt="EV Charge Planner – Agentic AI and Uniform Cost Search image placeholder">
+        <h2>EV Charge Planner – Agentic AI and Uniform Cost Search</h2>
+        <p>Plans the cheapest EV charging path using an agentic AI approach with Uniform Cost Search.</p>
+        <div class="chips"><span class="chip c0">Agentic AI</span><span class="chip c1">Uniform Cost Search</span><span class="chip c2">Next.js</span></div>
+        <ul class="details"><li>Cheapest-path planning with UCS</li><li>Dashboard interface</li><li>Group assessment project</li></ul>
+        <div class="actions">
+          <button type="button" class="btn small view-details">View Details</button>
+          <a class="btn outline small" href="#" data-link="ev"><i class="icon icon-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </article>
+    </section>
+
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-box glass">
+        <button type="button" class="modal-close" aria-label="Close"><i class="icon icon-x" aria-hidden="true"></i></button>
+        <h2 id="modalTitle"></h2>
+        <p id="modalText"></p>
+        <ul id="modalList"></ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; <span class="year">2026</span> Varun H. &middot; BCSL504 Web Technology Lab, Assignment 1</p>
+      <a href="#" class="to-top">Back to top &uarr;</a>
+    </footer>
+  </main>
+
+  <div class="toast glass" id="toast" role="status"></div>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/jquery-functions.js"></script>
+</body>
+</html>

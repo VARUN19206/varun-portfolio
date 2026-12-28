@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Varun H.</title>
+  <meta name="description" content="Resume and portfolio of Varun H., Full-Stack Developer and CSE student.">
+  <link rel="stylesheet" href="css/icons.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Mobile top bar -->
+  <header class="mobile-bar">
+    <a href="index.html" class="logo">VH</a>
+    <button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="icon icon-menu" aria-hidden="true"></i></button>
+  </header>
+
+  <!-- Sidebar navigation -->
+  <aside class="sidebar glass" id="sidebar">
+    <a href="index.html" class="logo">VH</a>
+    <p class="side-name">Varun H.</p>
+    <p class="side-role">Full-Stack Developer</p>
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="icon icon-house" aria-hidden="true"></i><span>Home</span></a></li>
+        <li><a href="about.html"><i class="icon icon-user" aria-hidden="true"></i><span>About Me</span></a></li>
+        <li><a href="education.html"><i class="icon icon-graduation-cap" aria-hidden="true"></i><span>Education</span></a></li>
+        <li><a href="skills.html"><i class="icon icon-code-xml" aria-hidden="true"></i><span>Skills</span></a></li>
+        <li><a href="projects.html"><i class="icon icon-folder" aria-hidden="true"></i><span>Projects</span></a></li>
+        <li><a href="certifications.html"><i class="icon icon-award" aria-hidden="true"></i><span>Certifications</span></a></li>
+        <li><a href="contact.html" class="active" aria-current="page"><i class="icon icon-mail" aria-hidden="true"></i><span>Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="theme-row">
+      <i class="icon icon-sun" aria-hidden="true"></i>
+      <button type="button" id="themeBtn" class="switch" aria-label="Switch light or dark theme"><span></span></button>
+      <i class="icon icon-moon" aria-hidden="true"></i>
+    </div>
+    <p class="motto">Dream &bull; Code &bull; Build</p>
+    <div class="socials"><a class="social" href="https://github.com/VARUN19206" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="icon icon-github" aria-hidden="true"></i></a><a class="social" href="#" data-link="linkedin" aria-label="LinkedIn" title="LinkedIn"><i class="icon icon-linkedin" aria-hidden="true"></i></a><a class="social" href="#" data-link="hackerrank" aria-label="HackerRank" title="HackerRank"><i class="icon icon-hackerrank" aria-hidden="true"></i></a><a class="social" href="https://leetcode.com/u/Varun123_H/" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode"><i class="icon icon-leetcode" aria-hidden="true"></i></a></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <div class="topbar">
+      <div class="search glass">
+        <i class="icon icon-search" aria-hidden="true"></i>
+        <input type="search" id="search" placeholder="Search pages, skills, projects..." autocomplete="off" aria-label="Search the site">
+        <ul id="searchResults" class="glass"></ul>
+      </div>
+      <a href="contact.html" class="badge glass"><span class="dot"></span>Available for Opportunities</a>
+    </div>
+
+    <header class="page-head reveal">
+      <h1>Get in <em>Touch</em></h1>
+      <p>Reach me directly or use the form.</p>
+    </header>
+    <section class="grid two">
+      <article class="card glass reveal ">
+        <div class="card-head"><h2><i class="icon icon-info" aria-hidden="true"></i> Contact Information</h2></div>
+        <ul class="ticks big"><li><i class="icon icon-mail" aria-hidden="true"></i> <a href="mailto:vv3750303@gmail.com">vv3750303@gmail.com</a></li><li><i class="icon icon-phone" aria-hidden="true"></i> <a href="tel:+918197789550">+91 81977 89550</a></li><li><i class="icon icon-map-pin" aria-hidden="true"></i> Chitradurga, Karnataka</li><li><i class="icon icon-linkedin" aria-hidden="true"></i> <a href="#" data-link="linkedin">LinkedIn profile</a></li><li><i class="icon icon-github" aria-hidden="true"></i> <a href="https://github.com/VARUN19206" target="_blank" rel="noopener">github.com/VARUN19206</a></li><li><i class="icon icon-hackerrank" aria-hidden="true"></i> <a href="#" data-link="hackerrank">HackerRank profile</a></li><li><i class="icon icon-leetcode" aria-hidden="true"></i> <a href="https://leetcode.com/u/Varun123_H/" target="_blank" rel="noopener">leetcode.com/u/Varun123_H</a></li></ul><div class="socials"><a class="social" href="https://github.com/VARUN19206" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="icon icon-github" aria-hidden="true"></i></a><a class="social" href="#" data-link="linkedin" aria-label="LinkedIn" title="LinkedIn"><i class="icon icon-linkedin" aria-hidden="true"></i></a><a class="social" href="#" data-link="hackerrank" aria-label="HackerRank" title="HackerRank"><i class="icon icon-hackerrank" aria-hidden="true"></i></a><a class="social" href="https://leetcode.com/u/Varun123_H/" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode"><i class="icon icon-leetcode" aria-hidden="true"></i></a></div>
+      </article>
+      <article class="card glass reveal ">
+        <div class="card-head"><h2><i class="icon icon-send" aria-hidden="true"></i> Send a Message</h2></div>
+        <form id="contactForm" novalidate><div class="field"><label for="name">Name</label><input type="text" id="name" maxlength="60"><small class="error" id="nameError"></small></div><div class="field"><label for="email">Email</label><input type="email" id="email" maxlength="100"><small class="error" id="emailError"></small></div><div class="field"><label for="subject">Subject</label><input type="text" id="subject" maxlength="100"><small class="error" id="subjectError"></small></div><div class="field"><label for="message">Message</label><textarea id="message" rows="5" maxlength="1000"></textarea><small class="error" id="messageError"></small></div><button type="submit" class="btn"><i class="icon icon-send" aria-hidden="true"></i> Send Message</button><p class="note">This opens your email app with the message filled in.</p><p id="formStatus" role="status"></p></form>
+      </article>
+    </section>
+
+    <footer>
+      <p>&copy; <span class="year">2026</span> Varun H. &middot; BCSL504 Web Technology Lab, Assignment 1</p>
+      <a href="#" class="to-top">Back to top &uarr;</a>
+    </footer>
+  </main>
+
+  <div class="toast glass" id="toast" role="status"></div>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/jquery-functions.js"></script>
+</body>
+</html>
