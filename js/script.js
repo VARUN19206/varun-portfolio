@@ -3,8 +3,8 @@
 
 /* ---- 1. EDIT THESE: paste your links between the quotes ---- */
 var LINKS = {
-  linkedin: "",     // e.g. "https://www.linkedin.com/in/your-id"
-  hackerrank: "",   // e.g. "https://www.hackerrank.com/profile/your-id"
+  linkedin: "https://www.linkedin.com/in/varun-h-a4318a389",
+  hackerrank: "https://www.hackerrank.com/profile/vv3750303",
   ngo: "",          // GitHub repository of the NGO project
   ev: ""            // GitHub repository of the EV Charge Planner
 };
