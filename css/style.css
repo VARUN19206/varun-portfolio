@@ -132,7 +132,7 @@ h1 em{font-style:normal;background:linear-gradient(135deg,#a855f7,#5b6cff);-webk
 .timeline li:last-child{padding-bottom:0}
 .timeline h3{font-size:13.5px}
 .timeline p{margin:0;color:var(--muted)}
-time{display:block;font-size:12px;color:var(--accent);font-weight:500}
+.when{display:block;font-size:12px;color:var(--accent);font-weight:500}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{padding:4px 14px;border:1px solid;border-radius:20px;font-size:12.5px;transition:.2s}
 .chip:hover{transform:scale(1.07)}
