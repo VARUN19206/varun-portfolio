@@ -178,7 +178,7 @@ body.light .todo{color:#9a5b00}
 .note{font-size:12px;color:var(--muted);margin-top:10px!important}
 
 /* ===== Footer, toast ===== */
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:10px;font-size:12px;color:var(--muted);border-top:1px solid var(--border)}
+footer{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;padding-top:10px;font-size:12px;color:var(--muted);border-top:1px solid var(--border)}
 .toast{position:fixed;right:20px;bottom:20px;z-index:60;padding:12px 18px;max-width:calc(100% - 40px);display:none;background:var(--bg)}
 .mobile-bar,.overlay{display:none}
 
