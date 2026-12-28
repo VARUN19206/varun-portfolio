@@ -91,7 +91,7 @@ main{margin-left:252px;padding:18px 20px 20px;max-width:1500px}
 .hello{display:inline-block;padding:2px 14px;border:1px solid var(--accent);border-radius:20px;font-size:13px}
 .intro h1{font-size:clamp(38px,4.5vw,60px);line-height:1.15}
 h1 em{font-style:normal;background:linear-gradient(135deg,#a855f7,#5b6cff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.intro h3{font-size:16px;margin-bottom:8px}
+.intro h2{font-size:16px;margin-bottom:8px}
 .intro p{color:var(--muted);max-width:420px}
 
 /* CSS-drawn laptop with floating skill tags */
